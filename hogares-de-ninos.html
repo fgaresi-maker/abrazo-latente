@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hogares de niños | Abrazo Latente</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fcf9f8;--surface:#ffffff;--tint:#f7ecea;--ink:#0b0b0b;--line:#e8dcda;--rose:#c8281a;--rose-ink:#ffffff;--display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;--body:'Figtree','Segoe UI',system-ui,sans-serif}
+*{box-sizing:border-box}
+html{font-size:118.75%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.1rem/1.6 var(--body)}
+.wrap{max-width:1000px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+.brand{font:700 1.25rem var(--display);color:var(--ink);text-decoration:none}
+.brand span{color:var(--rose)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--rose);color:var(--rose-ink);font:600 1rem var(--body);padding:12px 22px;border-radius:999px;border:0;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:hover{filter:brightness(1.08)}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+main{padding-block:40px 56px}
+.eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--rose);margin:0 0 8px}
+h1{font:700 clamp(2rem,6vw,3.4rem)/1.05 var(--display);letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
+.lead{max-width:60ch;font-size:1.2rem;margin:0 0 28px}
+figure{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 20px 50px -30px rgba(0,0,0,.45)}
+figure img{display:block;width:100%;height:auto}
+figcaption{padding:14px 20px;color:#3a3232;font-size:1rem}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+</style></head><body>
+<header><div class="wrap"><a class="brand" href="index.html">Abrazo <span>Latente</span></a><button class="btn alt" id="lg" type="button">English</button></div></header>
+<main class="wrap">
+<p class="eyebrow" data-es="Qué hacemos" data-en="What we do">Qué hacemos</p>
+<h1 data-es="Hogares de niños" data-en="Children's homes">Hogares de niños</h1>
+<p class="lead" data-es="Cuidado y contención cotidiana para niños y niñas que necesitan un hogar donde sentirse seguros." data-en="Daily care and comfort for children who need a home where they can feel safe.">Cuidado y contención cotidiana para niños y niñas que necesitan un hogar donde sentirse seguros.</p>
+<figure><img src="WhatsApp%20Image%202026-12-21%20at%2015.45.38.jpeg" alt="Chicos y voluntarias del hogar de niños saludando en el patio"><figcaption data-es="Chicos y voluntarias del hogar, en un día de visita." data-en="Children and volunteers at the home, on a visiting day.">Chicos y voluntarias del hogar, en un día de visita.</figcaption></figure>
+<div class="act"><a class="btn" href="index.html#programas" data-es="Volver al sitio" data-en="Back to the site">Volver al sitio</a><a class="btn alt" href="index.html#sumate" data-es="Quiero ayudar" data-en="I want to help">Quiero ayudar</a></div>
+</main>
+<script>
+(function(){var lang='es';try{if(localStorage.getItem('al-lang')==='en')lang='en'}catch(e){}
+var b=document.getElementById('lg');
+function ap(){document.querySelectorAll('[data-es]').forEach(function(e){e.textContent=e.getAttribute('data-'+lang)});document.documentElement.lang=lang;document.title=lang==='en'?"Children's homes | Abrazo Latente":'Hogares de niños | Abrazo Latente';b.textContent=lang==='en'?'Español':'English'}
+b.addEventListener('click',function(){lang=lang==='en'?'es':'en';try{localStorage.setItem('al-lang',lang)}catch(e){}ap()});ap()})();
+</script>
+</body></html>
